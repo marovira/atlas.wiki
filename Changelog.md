@@ -1,5 +1,15 @@
 # Atlas Changelog
 
+## v1.3
+### Features
+* Adds wrappers for OpenGL VAOs and VBOs.
+* Adds an FPS counter for animation driven scenes.
+
+
+## Fixes
+* Scene switching now works correctly.
+* Primitives use the new VAO and VBO classes.
+
 ## v1.2
 ### Features
 * Introduces the primitives module. This offers a set of polygonal primitives that are generated for faster OpenGL development.

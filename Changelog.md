@@ -1,5 +1,21 @@
 # Atlas Changelog
 
+## v1.4
+### Features
+* Adds variadic log macros. This allows syntax similar to ``printf``.
+* Exposes primitives data, so that vertex, normal, and index data can be modified as required.
+* Adds TinyObjLoader as a dependecy to load obj files. Also adds a wrapper class to handle this.
+* Adds scroll callback for scenes.
+* Users can now specify the OpenGL context that will be used for their application at startup.
+* Adds a set of exceptions all linked to the logging system within Atlas.
+* Adds the ability to add/delete shaders on command, and also allows users to reload shaders as required. Also, error handling is now improved.
+
+### Fixes
+* Removes obsolete GLI header.
+* Removes circular include in Buffer.
+* ``compileShaders()`` now returns true on success.
+
+
 ## v1.3
 ### Features
 * Adds wrappers for OpenGL VAOs and VBOs.

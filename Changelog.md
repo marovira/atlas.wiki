@@ -1,5 +1,28 @@
 # Atlas Changelog
 
+## v2.0
+### Features
+* Introduces STBImage as a way of loading textures and a wrapper for texture objects.
+* Extends buffers to support uniform blocks.
+* Adds the ability to create debug contexts (both on command and automatically for debug builds).
+* Removes GLEW and replaces it with gl3w.
+* Adds a new feature to the application interface: users can now pass in a list of settings for the created window.
+* Updates to the latest version of all external libraries.
+* Trims down the compiler definitions for Atlas.
+* Removes unnecessary primitives module.
+* Cleans up all headers and forward declarations.
+* Removes all namespace macros, and changes buffer macros to ``constexpr`` functions.
+* Implements shader include and hot reloading.
+
+
+### Fixes
+* Fixes the linking log for shaders.
+* Removes compiler warnings for STB.
+* Fixes linking flags for Unix systems.
+* Fixes ambiguous call to ``std::abs``.
+* Atlas can now be built as "Edit and Continue" in MSVC.
+* Enhances Camera interface.
+
 ## v1.4
 ### Features
 * Adds variadic log macros. This allows syntax similar to ``printf``.
@@ -9,6 +32,7 @@
 * Users can now specify the OpenGL context that will be used for their application at startup.
 * Adds a set of exceptions all linked to the logging system within Atlas.
 * Adds the ability to add/delete shaders on command, and also allows users to reload shaders as required. Also, error handling is now improved.
+* Fixes undefined ``va_start/_end()`` in Linux.
 
 ### Fixes
 * Removes obsolete GLI header.

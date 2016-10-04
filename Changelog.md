@@ -13,6 +13,7 @@
 * Cleans up all headers and forward declarations.
 * Removes all namespace macros, and changes buffer macros to ``constexpr`` functions.
 * Implements shader include and hot reloading.
+* Adds ImGUI as an external library for immediate GUI support.
 
 
 ### Fixes

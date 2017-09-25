@@ -97,7 +97,7 @@ set(TEST_SHADER_LIST
     # Add your files here.
     PARENT_SCOPE)
 ```
-With all of this done, we just need to add a main file to our `source` directory (it can be empty for now). After that, add the following file to `include` (if you are using the custom header in the include `CMakeLists.txt`).
+With all of this done, we just need to add a main file to our `source` directory (it can be empty for now). After that, add the following file to `include` (if you are using the custom header in the include `CMakeLists.txt`) and save it as `Paths.hpp`.
 
 ```cpp
 #ifndef TEST_INCLUDE_PATHS_HPP
